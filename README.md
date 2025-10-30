@@ -16,7 +16,7 @@ Este proyecto corresponde al módulo **M5D2 del Bootcamp de Seguridad en Redes**
 
 ## 🧱 Topología general
 
-![Topología de red](docs/M5D2_topologia.png)
+![Topología de red](./docs/M5D2_topologia.png)
 
 **Equipos:**
 
